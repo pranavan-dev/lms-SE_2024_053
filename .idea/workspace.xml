@@ -22,7 +22,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="D:/lms-SE_2024_053" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -37,7 +37,7 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$PROJECT_DIR$/src/lms/model/LibraryItem.java" root0="SKIP_INSPECTION" />
+    <setting file="file://D:lms-SE_2024_053/src/lms/model/LibraryItem.java" root0="SKIP_INSPECTION" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -45,61 +45,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1817465646650387" />
-      <entry key="MS500" value="1.7110666346988535" />
-      <entry key="S2" value="2.1289116743381316" />
-      <entry key="S5" value="3.336096691594479" />
-      <entry key="S10" value="4.584538924171703" />
-      <entry key="S30" value="6.010000271448885" />
-      <entry key="S60" value="6.477202653627046" />
-      <entry key="M2" value="6.731239078514912" />
-      <entry key="M5" value="6.891394295922565" />
-      <entry key="M10" value="7.064165399897894" />
-      <entry key="M15" value="7.877849076703126" />
-      <entry key="M30" value="17.17529770181813" />
-      <entry key="H1" value="52.00496906924853" />
-      <entry key="H2" value="111.48453120528406" />
-      <entry key="H4" value="170.42172568924047" />
-      <entry key="D1" value="247.35863635972515" />
-      <entry key="W1" value="264.0915699579985" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="9.536973773892833E-255" />
+      <entry key="S2" value="4.5317047173560096E-64" />
+      <entry key="S5" value="7.637659413568916E-26" />
+      <entry key="S10" value="5.921007912771296E-13" />
+      <entry key="S30" value="3.3320519606761624E-4" />
+      <entry key="S60" value="0.054221335586866294" />
+      <entry key="M2" value="0.6969209328366226" />
+      <entry key="M5" value="3.233075338796002" />
+      <entry key="M10" value="5.465002603265025" />
+      <entry key="M15" value="7.047734006044727" />
+      <entry key="M30" value="16.185196103498363" />
+      <entry key="H1" value="49.60361057579927" />
+      <entry key="H2" value="108.75790750285577" />
+      <entry key="H4" value="168.79192060652952" />
+      <entry key="D1" value="248.4758124706659" />
+      <entry key="W1" value="265.95678167088886" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.393764040100781E-10" />
-      <entry key="MS500" value="0.011957410103658308" />
-      <entry key="S2" value="0.4444119593824602" />
-      <entry key="S5" value="1.3699568763191952" />
-      <entry key="S10" value="2.248191318837451" />
-      <entry key="S30" value="3.270138617624133" />
-      <entry key="S60" value="3.6124146460744835" />
-      <entry key="M2" value="3.800142086944134" />
-      <entry key="M5" value="3.920043309677574" />
-      <entry key="M10" value="4.207063567132637" />
-      <entry key="M15" value="5.77514090024817" />
-      <entry key="M30" value="20.67044146736181" />
-      <entry key="H1" value="64.33864938205542" />
-      <entry key="H2" value="127.82502236295888" />
-      <entry key="H4" value="185.8273095596199" />
-      <entry key="D1" value="257.99991127630585" />
-      <entry key="W1" value="273.3434594180401" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000012475607" />
+      <entry key="S30" value="1.0019042815125303" />
+      <entry key="S60" value="1.0926267518176698" />
+      <entry key="M2" value="1.7944261256959892" />
+      <entry key="M5" value="4.120650260990133" />
+      <entry key="M10" value="6.1312770313145615" />
+      <entry key="M15" value="8.113134581993926" />
+      <entry key="M30" value="21.89954502255492" />
+      <entry key="H1" value="63.81004425608221" />
+      <entry key="H2" value="127.35608089343206" />
+      <entry key="H4" value="186.84216527533184" />
+      <entry key="D1" value="262.07422201005176" />
+      <entry key="W1" value="278.20324248221635" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.18174657998534677" />
-      <entry key="MS500" value="0.7413684152524139" />
-      <entry key="S2" value="1.8463836690615822" />
-      <entry key="S5" value="4.22235178364533" />
-      <entry key="S10" value="6.514771672715825" />
-      <entry key="S30" value="9.14611867943356" />
-      <entry key="S60" value="10.017987865152177" />
-      <entry key="M2" value="10.49430431700147" />
-      <entry key="M5" value="10.796282313510426" />
-      <entry key="M10" value="11.263047107407822" />
-      <entry key="M15" value="13.645267200528439" />
-      <entry key="M30" value="37.83128523436722" />
-      <entry key="H1" value="116.32051461537836" />
-      <entry key="H2" value="239.28606295158454" />
-      <entry key="H4" value="356.2317079476619" />
-      <entry key="D1" value="505.354483346523" />
-      <entry key="W1" value="537.4344127369778" />
+      <entry key="MS100" value="2.502719601686159E-7" />
+      <entry key="MS500" value="0.04782802405695835" />
+      <entry key="S2" value="0.46764964581025337" />
+      <entry key="S5" value="0.7378502757191655" />
+      <entry key="S10" value="0.8589821172721209" />
+      <entry key="S30" value="0.9528000445394487" />
+      <entry key="S60" value="1.1205850889900302" />
+      <entry key="M2" value="2.471992067103281" />
+      <entry key="M5" value="7.33689960704946" />
+      <entry key="M10" value="11.583767587519961" />
+      <entry key="M15" value="15.14972423839067" />
+      <entry key="M30" value="38.06938349045827" />
+      <entry key="H1" value="113.3907570837474" />
+      <entry key="H2" value="236.09061145852417" />
+      <entry key="H4" value="355.6166842321702" />
+      <entry key="D1" value="510.5459104366858" />
+      <entry key="W1" value="544.1593972108034" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -116,6 +116,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.GuiMain.executor": "Run",
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -149,7 +150,7 @@
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="lms.Main" />
       <module name="lms-SE_2024_053" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/lms" />
+      <option name="WORKING_DIRECTORY" value="D:lms-SE_2024_053/src/lms" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="lms.*" />

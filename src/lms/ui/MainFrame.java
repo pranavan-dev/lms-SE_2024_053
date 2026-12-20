@@ -8,6 +8,7 @@ import lms.service.LibraryController;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
+import java.net.URL;
 
 public class MainFrame extends JFrame {
 
@@ -58,7 +59,14 @@ public class MainFrame extends JFrame {
         JLabel heading = new JLabel("Library Management System", SwingConstants.CENTER);
         heading.setFont(heading.getFont().deriveFont(Font.BOLD, 20f));
         heading.setBorder(BorderFactory.createEmptyBorder(10, 0, 6, 0));
+        URL iconURL = getClass().getResource("/lms/assets/Icon.png");
 
+        if (iconURL != null) {
+            ImageIcon icon = new ImageIcon(iconURL);
+            setIconImage(icon.getImage());
+        } else {
+            System.err.println("Application icon not found!");
+        }
 
         JPanel buttons = new JPanel(new FlowLayout(FlowLayout.RIGHT, 10, 6));
         buttons.add(new JLabel("Member:"));

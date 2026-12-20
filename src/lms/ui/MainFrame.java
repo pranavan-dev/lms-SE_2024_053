@@ -3,14 +3,11 @@ package lms.ui;
 import lms.exception.ItemNotAvailableException;
 import lms.exception.MemberNotFoundException;
 import lms.model.*;
-import lms.service.Library;
 import lms.service.LibraryController;
 
 import javax.swing.*;
-        import javax.swing.border.EmptyBorder;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
-        import java.net.URL;
 
 public class MainFrame extends JFrame {
 
@@ -34,7 +31,7 @@ public class MainFrame extends JFrame {
         super("Library Management System");
         this.controller = controller;
 
-        // ---- table (CENTER) ----
+
         String[] columns = {"ID", "Title", "Type", "Detail", "Status"};
         tableModel = new DefaultTableModel(columns, 0) {
             @Override public boolean isCellEditable(int row, int col) { return false; }
@@ -46,7 +43,6 @@ public class MainFrame extends JFrame {
         table.getColumnModel().getColumn(3).setPreferredWidth(140);
         table.getColumnModel().getColumn(4).setPreferredWidth(190);
 
-        // ---- form (WEST) ----
         JPanel form = new JPanel(new GridLayout(0, 2, 6, 8));
         form.setBorder(BorderFactory.createTitledBorder("New item"));
         form.add(new JLabel("Type:"));    form.add(typeBox);
@@ -58,12 +54,12 @@ public class MainFrame extends JFrame {
         west.setBorder(BorderFactory.createEmptyBorder(8, 8, 8, 4));
         west.add(form, BorderLayout.NORTH);
 
-        // ---- title (NORTH) ----
+
         JLabel heading = new JLabel("Library Management System", SwingConstants.CENTER);
         heading.setFont(heading.getFont().deriveFont(Font.BOLD, 20f));
         heading.setBorder(BorderFactory.createEmptyBorder(10, 0, 6, 0));
 
-        // ---- buttons + member picker + status (SOUTH) ----
+
         JPanel buttons = new JPanel(new FlowLayout(FlowLayout.RIGHT, 10, 6));
         buttons.add(new JLabel("Member:"));
         buttons.add(memberBox);
@@ -89,9 +85,6 @@ public class MainFrame extends JFrame {
         refreshTable();
     }
 
-    // ------------------------------------------------------------------
-    // EVENTS: "when this happens, run that"
-    // ------------------------------------------------------------------
     private void wireEvents() {
         addButton.addActionListener(e -> onAdd());
         borrowButton.addActionListener(e -> onBorrow());
@@ -137,9 +130,6 @@ public class MainFrame extends JFrame {
         }
     }
 
-    // ------------------------------------------------------------------
-    // helpers
-    // ------------------------------------------------------------------
     private String selectedItemId() {
         int row = table.getSelectedRow();
         if (row < 0) {

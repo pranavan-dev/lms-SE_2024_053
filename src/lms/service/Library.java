@@ -102,7 +102,7 @@ public class Library {
         throw new ItemNotAvailableException("No item with id : "+itemId);
     }
 
-    public void borrowItem(String itemId, String memberId) throws ItemNotAvailableException, MemberNotFoundException {
+    public void borrowItem(String itemId, String memberId) throws ItemNotAvailableException{
         Member member = findMember(memberId);
         LibraryItem item = findItem(itemId);
         item.loan(member);

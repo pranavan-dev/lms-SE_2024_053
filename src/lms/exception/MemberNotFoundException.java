@@ -1,6 +1,6 @@
 package lms.exception;
 
-public class MemberNotFoundException extends Exception{
+public class MemberNotFoundException extends RuntimeException {
     private final String memberId;
 
     public MemberNotFoundException(String memberId) {

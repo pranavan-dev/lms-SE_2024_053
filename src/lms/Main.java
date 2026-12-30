@@ -1,45 +1,14 @@
 
 package lms;
 
-import lms.model.*;
 import lms.service.Library;
+import lms.model.*;
 
 public class Main {
 
     public static void main(String[] args) {
 
         Library library = new Library();
-
-
-//        Book book1 = new Book("B001", "Clean Code", "Robert C. Martin");
-//        Book book2 = new Book("B002", "Effective Java", "Joshua Bloch");
-//
-//        DVD dvd1 = new DVD("D001", "Introduction to Algorithms", 120);
-//
-//        library.addItem(book1);
-//        library.addItem(book2);
-//        library.addItem(dvd1);
-//
-//        Student student = new Student("M001", "Pranavan");
-//
-//        Staff staff = new Staff("M002", "Kasun Silva");
-//
-//        library.addMember(student);
-//        library.addMember(staff);
-//
-//        library.listItems();
-//
-//        library.listMembers();
-//
-//        library.printAllLateFees(3);
-//
-//        try {
-//            Book invalidBook = new Book("B003", "", "Unknown");
-//
-//        } catch (IllegalArgumentException e) {
-//            System.out.println("Rejected invalid book: " + e.getMessage());
-//        }
-
 
         // ------ Week 04 ------
         Book book = new Book("B001","Clean Code", "Robert Martin");
@@ -77,17 +46,10 @@ public class Main {
         library.lend(magazine,staff);
 
         System.out.println("-- Reservations --");
-        library.reserveIfPossible(magazine,staff);
-        library.reserveIfPossible(dvd,staff);
+        library.reserveIfPossible(book, staff);
+        library.reserveIfPossible(dvd, staff);
 
         System.out.println("--- Members ranked by activity ---");
         library.printMembersByActivity();
-
-        //Experiment 01
-        //LibraryItem item = new LibraryItem("X","Y");
-
-
-
-
     }
 }

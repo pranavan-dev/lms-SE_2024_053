@@ -57,20 +57,16 @@ public class Member implements Comparable<Member>{
     }
 
     @Override
-    public String toString() {
-        return getClass().getSimpleName()+ "{id='" + memberId + "', name='" + name+ "', borrowedCount=" + borrowedCount+ ", limit=" + maxBorrowLimit + "}";
-    }
-
-    @Override
     public int compareTo(Member other) {
         return Integer.compare(other.borrowedCount, this.borrowedCount);
 
     }
 
-    //Experiment 03
-//    @Override
-//    public int compareTo(Member other) {
-//        return Integer.compare(this.borrowedCount, other.borrowedCount);
-//
-//    }
+    @Override
+    public String toString() {
+        return getClass().getSimpleName()+ "{id='" + memberId + "', name='" + name+ "', borrowedCount=" + borrowedCount+ ", limit=" + maxBorrowLimit + "}";
+    }
+
+
+
 }

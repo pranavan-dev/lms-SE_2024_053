@@ -1,16 +1,16 @@
 package lms.ui;
 
-import lms.service.Library;
 import lms.model.Book;
 import lms.model.DVD;
 import lms.model.LibraryItem;
 import lms.model.Magazine;
+import lms.service.Library;
 
 import javax.swing.*;
-        import javax.swing.border.EmptyBorder;
+import javax.swing.border.EmptyBorder;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
-        import java.net.URL;
+import java.net.URL;
 
 public class MainFrame extends JFrame {
 

@@ -3,8 +3,8 @@ package lms;
 
 import lms.exception.ItemNotAvailableException;
 import lms.exception.MemberNotFoundException;
-import lms.service.Library;
 import lms.model.*;
+import lms.service.Library;
 
 public class Main {
 

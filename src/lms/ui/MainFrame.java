@@ -1,9 +1,14 @@
 package lms.ui;
 
+<<<<<<< Updated upstream
+=======
+import lms.service.Library;
+>>>>>>> Stashed changes
 import lms.model.Book;
 import lms.model.DVD;
 import lms.model.LibraryItem;
 import lms.model.Magazine;
+<<<<<<< Updated upstream
 import lms.service.Library;
 
 import javax.swing.*;
@@ -11,6 +16,14 @@ import javax.swing.border.EmptyBorder;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 import java.net.URL;
+=======
+
+import javax.swing.*;
+        import javax.swing.border.EmptyBorder;
+import javax.swing.table.DefaultTableModel;
+import java.awt.*;
+        import java.net.URL;
+>>>>>>> Stashed changes
 
 public class MainFrame extends JFrame {
 

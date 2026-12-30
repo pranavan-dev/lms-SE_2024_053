@@ -7,7 +7,11 @@ import lms.model.Member;
 import lms.service.Library;
 import lms.ui.MainFrame;
 
+<<<<<<< Updated upstream
 import javax.swing.*;
+=======
+import javax.swing.SwingUtilities;
+>>>>>>> Stashed changes
 
 public class GuiMain {
 

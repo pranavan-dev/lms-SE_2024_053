@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+<<<<<<< Updated upstream
   <component name="AirSandboxBuildReloadHold">{}</component>
+=======
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
+  <component name="AirSandboxBuildReloadHold"><![CDATA[{}]]></component>
+>>>>>>> Stashed changes
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>

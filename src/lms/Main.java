@@ -118,7 +118,10 @@ public class Main {
         } finally {
             System.out.println("   (attempt finished: item " + itemId + ", member " + memberId + ")");
         }
+<<<<<<< Updated upstream
 
 
+=======
+>>>>>>> Stashed changes
     }
 }

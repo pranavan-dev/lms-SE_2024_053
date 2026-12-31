@@ -53,13 +53,15 @@ public abstract class LibraryItem implements Loanable{
 
     @Override
     public void loan(Member member) {
-        if(isBorrowed || member.getBorrowedCount() >= member.getMaxBorrowLimit()){
+        if (isBorrowed) {
             System.out.println(title + " is already on loan.");
-            return;
+        } else if (member.getBorrowedCount() >= member.getMaxBorrowLimit()) {
+            System.out.println(member.getName() + " has reached the limit of " + member.getMaxBorrowLimit() + " items.");
+        } else {
+            isBorrowed = true;
+            member.incrementBorrowedCount();
+            System.out.println(title + " loaned to " + member.getName());
         }
-        isBorrowed = true;
-        member.incrementBorrowedCount();
-        System.out.println(title +  " loaned to " + member.getName());
     }
 
     @Override
